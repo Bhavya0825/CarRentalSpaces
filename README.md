@@ -18,6 +18,7 @@ A full-stack web application built with **React + Vite** frontend and **Python +
 
 1. Open a terminal in the project folder
 2. Install frontend dependencies
+install npm in ur local machine first
 
 ```bash
 npm install
