@@ -51,3 +51,4 @@ python app.py
 - App uses browser LocalStorage to persist rental spaces, bookings, favorites, and preferences
 - If the backend restarts, in-memory data resets, but browser LocalStorage remains intact for the current browser
 Learning GitHub workflow
+practice change
